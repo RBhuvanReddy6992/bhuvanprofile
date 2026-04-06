@@ -3,7 +3,7 @@ import React from "react";
 function About() {
   return (
     <section style={styles.about} id="about">
-      {/* Left Side - About Me */}
+     
       <div style={styles.aboutLeft}>
         <h2 style={styles.heading}>About Me</h2>
 
@@ -15,9 +15,9 @@ function About() {
           I’m continuously learning and seeking opportunities to grow as a backend-focused software engineer with full-stack exposure.
         </p>
 
-        {/* Resume Button below About Me text */}
+        
         <a
-          href="https://docs.google.com/document/d/1Tut17aXtqDubLRgZxqbjcT_7LZsYD2uG/edit?usp=sharing&ouid=102824729528321535385&rtpof=true&sd=true"
+          href="https://docs.google.com/document/d/1j0yA3zKmjWwFcW1HOUKdO8YqAEUQbTbGCORhtc2-1hs/edit?tab=t.0"
           target="_blank"
           rel="noopener noreferrer"
           style={styles.resumeBtn}
@@ -26,7 +26,7 @@ function About() {
         </a>
       </div>
 
-      {/* Right Side - Certifications */}
+      
       <div style={styles.aboutRight}>
         <h3 style={styles.subHeading}>Certifications</h3>
 
@@ -57,12 +57,12 @@ const styles = {
     gap: "60px",
     alignItems: "flex-start",
     padding: "80px 10%",
-    flexWrap: "wrap", // Makes it responsive
+    flexWrap: "wrap", 
   },
 
   aboutLeft: {
     flex: 2,
-    minWidth: "300px", // Ensures mobile doesn't shrink too much
+    minWidth: "300px", 
   },
 
   aboutRight: {

@@ -3,6 +3,14 @@ import React from "react";
 function Projects() {
   const projects = [
     {
+      title: "E-commerce Backend Application", 
+description:
+  "This project is an E-commerce Backend application developed using Java and Spring Boot, following a Microservices Architecture. It is designed to handle core functionalities such as user management, product management, and order processing in a scalable and modular way.",
+ProjectStatus : "Under Development",
+  tech: "Java, Spring Boot, Spring Data JPA, MySQL,SpringSecurity, RESTful APIs,Apache Kafka",
+github: "https://github.com/RBhuvanReddy6992/EcommerceBackendApplication"
+    },
+    {
       title: "Library Management System",
 description:
   "A full-stack Library Management System built using Spring Boot, enabling efficient management of books, users, and transactions. Features include RESTful APIs, CRUD operations, role-based access, and MySQL database integration.",
